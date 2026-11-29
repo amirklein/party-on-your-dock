@@ -4,9 +4,9 @@ Near-term ideas for party-on-your-dock. None of these require editing app bundle
 
 ## Next
 
-- [ ] CHANGELOG: batch #313-319 follow-up
-- [ ] themes/example README: `make help` guard hint
-- [ ] FAQ: themes/README make help cross-link
+- [ ] CHANGELOG: batch #320-323 follow-up
+- [ ] ART: themes/README pack workflow link
+- [ ] PR template: themes/README when theme docs change
 
 ## Shipped
 
@@ -45,6 +45,7 @@ Near-term ideas for party-on-your-dock. None of these require editing app bundle
 - [x] Batch #305-307: ROADMAP/CHANGELOG ship #299-304, PR template Makefile guard note
 - [x] Batch #308-311: README/install-deps guard echo, FAQ coverage→AGENTS validate
 - [x] Batch #313-319: CI make help Guards grep, README make-help cross-links, ARCHITECTURE note
+- [x] Batch #320-323: AGENTS README make-help, themes/README guard note
 
 ## Non-goals
 
