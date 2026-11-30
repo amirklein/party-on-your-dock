@@ -9,6 +9,8 @@ make init-theme NAME="My Theme"
 # generate logo-only transparent PNGs named like ./scripts/poyd dock apps
 ```
 
+Run `make help` from the repo root for `THEME=<slug>` / `NAME="..."` guard messages.
+
 Workflow:
 
 ```bash
