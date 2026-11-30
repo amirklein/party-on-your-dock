@@ -56,7 +56,7 @@ Agents: read [`AGENTS.md`](./AGENTS.md) and [`SAFETY.md`](./SAFETY.md) — no bu
 
 Want to contribute? See [`CONTRIBUTING.md`](./CONTRIBUTING.md). Release checklist: [`RELEASING.md`](./RELEASING.md).
 
-Example theme scaffold: [`themes/example/`](./themes/example/).
+Theme packs: [`themes/README.md`](./themes/README.md). Example scaffold: [`themes/example/`](./themes/example/).
 
 Common questions: [`FAQ.md`](./FAQ.md). Theme prompts with agents: [`AGENTS.md`](./AGENTS.md).
 
