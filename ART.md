@@ -34,4 +34,4 @@ make refresh
 make revert
 ```
 
-See also [`themes/example/`](./themes/example/) for a documented pack scaffold.
+See also [`themes/README.md`](./themes/README.md) (pack layout, `make help` guards) and [`themes/example/`](./themes/example/) for a documented scaffold.
