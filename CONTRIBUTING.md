@@ -32,7 +32,7 @@ Prefer small PRs:
 
 ## Make workflow
 
-Run `make help` to see THEME=`/`NAME=` guard messages before scoped targets.
+Run `make help` to see THEME=`/`NAME=` guard messages before scoped targets. Theme pack layout: [`themes/README.md`](./themes/README.md).
 
 ```bash
 make install-deps
