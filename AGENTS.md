@@ -29,7 +29,7 @@ Run `make help` (see [README quick start](./README.md#quick-start)) for `THEME`/
 ./scripts/poyd init-theme "Nintendo 64"
 ./scripts/poyd themes
 ```
-- Theme directory: `themes/<slug>/`.
+- Theme directory: `themes/<slug>/`. Pack layout: [`themes/README.md`](./themes/README.md).
 
 ### 2. Ensure PNG originals exist
 ```bash
