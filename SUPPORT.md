@@ -5,7 +5,8 @@
 1. [`FAQ.md`](./FAQ.md) — Dock refresh, Gatekeeper, revert
 2. [`SAFETY.md`](./SAFETY.md) — what is never allowed
 3. [`AGENTS.md`](./AGENTS.md) — agent workflow for theme prompts
-4. [`themes/example/`](./themes/example/) — documented theme pack scaffold
+4. [`themes/README.md`](./themes/README.md) — theme pack layout (`make help` guards)
+4b. [`themes/example/`](./themes/example/) — documented example scaffold
 5. [`CONTRIBUTING.md`](./CONTRIBUTING.md#make-workflow) — Make workflow for theme packs (`make themes` lists packs)
 6. `./scripts/install-deps.sh` or `make install-deps` — Homebrew fileicon + script permissions
 7. `./scripts/poyd doctor` or `make doctor` — local setup checks
