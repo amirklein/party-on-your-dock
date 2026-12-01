@@ -17,7 +17,7 @@ party-on-your-dock is currently versioned lightly via `./scripts/poyd version`.
    make extract || true
    make doctor
    make version
-   make themes
+   make themes   # pack layout: themes/README.md
    make list | head -5
    make dock || true
    make status || true
