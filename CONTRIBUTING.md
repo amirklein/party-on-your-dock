@@ -8,7 +8,7 @@ Read [`SAFETY.md`](./SAFETY.md) and the hard rules in [`AGENTS.md`](./AGENTS.md)
 
 - **Never** edit files inside an `.app` bundle (no `.icns`, `Assets.car`, `Info.plist`, or `codesign --sign`).
 - Apply icons only via `fileicon` / `NSWorkspace.setIcon` custom icons.
-- Theme art should be **logo-only** on a transparent background.
+- Theme art should be **logo-only** on a transparent background. Pack workflow: [`themes/README.md`](./themes/README.md).
 
 ## Local setup
 
