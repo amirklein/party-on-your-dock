@@ -1,5 +1,7 @@
 # example
 
+Pack layout: [`../README.md`](../README.md).
+
 Documented **example theme pack** — no bundled PNGs. Copy this folder as a starting point:
 
 ```bash
