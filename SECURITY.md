@@ -24,6 +24,6 @@ Include:
 
 If you find a path in the CLI or docs that suggests violating these constraints, please report it.
 
-Theme packs: [`themes/README.md`](./themes/README.md). Logo-only art: [`ART.md`](./ART.md).
+Operational safety: [`SAFETY.md`](./SAFETY.md). Theme packs: [`themes/README.md`(./themes/README.md). Logo-only art: [`ART.md`](./ART.md).
 
 After theming, `./scripts/poyd verify --dock` or `make verify` can flag broken signatures.
