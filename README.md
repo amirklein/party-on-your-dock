@@ -83,6 +83,8 @@ See [`SECURITY.md`](./SECURITY.md) for vulnerability reporting and hard security
 
 ## Community
 
+Theme pack authors: [`themes/README.md`](./themes/README.md).
+
 See [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
 
 ## License
