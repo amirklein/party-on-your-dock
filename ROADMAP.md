@@ -4,9 +4,9 @@ Near-term ideas for party-on-your-dock. None of these require editing app bundle
 
 ## Next
 
-- [ ] CHANGELOG: batch #329-335 follow-up
-- [ ] ARCHITECTURE: themes/README in CI/docs map
-- [ ] SAFETY: themes/README + ART cross-link
+- [ ] CHANGELOG: batch #336-340 follow-up
+- [ ] CODE_OF_CONDUCT: themes/README community pointer
+- [ ] ART: SAFETY cross-link for bundle edits
 
 ## Shipped
 
@@ -48,6 +48,7 @@ Near-term ideas for party-on-your-dock. None of these require editing app bundle
 - [x] Batch #320-323: AGENTS README make-help, themes/README guard note
 - [x] Batch #324-328: themes/example+FAQ+CONTRIBUTING themes/README cross-links
 - [x] Batch #329-335: ART/PR template/README/SUPPORT/AGENTS themes/README links
+- [x] Batch #336-340: RELEASING/SECURITY/themes-example themes/README links
 
 ## Non-goals
 
