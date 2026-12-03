@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Docs: FAQ, SUPPORT, ROADMAP, RELEASING, CONTRIBUTING, CODE_OF_CONDUCT, ART.md, ARCHITECTURE.md; AGENTS Make shortcuts table; CONTRIBUTING Make workflow
 - Example theme scaffold: `themes/example/`
 - CI: macOS smoke (help + make help Guards grep, themes, doctor, status, version, missing, validate, dry-run, coverage, refresh-dock, make preview, make preview-revert, make help, make coverage, make doctor, make missing, make init-theme, install-deps, make version, make themes, make list, make dock, make status, make verify, make refresh, make revert, make extract, make apply)
+- Docs/CI batch #341-346: ARCHITECTURE/SAFETY/themes/README/CONTRIBUTING safety cross-links, ROADMAP ship #336-340
 - Docs/CI batch #336-340: RELEASING/SECURITY/themes-example themes/README links, ROADMAP ship #329-335
 - Docs/CI batch #329-335: ART/PR template/README/SUPPORT/AGENTS themes/README links
 - Docs/CI batch #324-328: themes/example+FAQ+CONTRIBUTING themes/README links, ROADMAP ship #320-323
