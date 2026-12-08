@@ -4,7 +4,7 @@ Thanks for helping throw a better costume party on the Dock.
 
 ## Ground rules
 
-Read [`SAFETY.md`](./SAFETY.md) and the hard rules in [`AGENTS.md`](./AGENTS.md) first.
+Read [`SAFETY.md`](./SAFETY.md) (required for theme/apply PRs) and the hard rules in [`AGENTS.md`](./AGENTS.md) first.
 
 - **Never** edit files inside an `.app` bundle (no `.icns`, `Assets.car`, `Info.plist`, or `codesign --sign`).
 - Apply icons only via `fileicon` / `NSWorkspace.setIcon` custom icons.
