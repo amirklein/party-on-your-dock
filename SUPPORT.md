@@ -3,7 +3,7 @@
 ## Self-serve
 
 1. [`FAQ.md`](./FAQ.md) — Dock refresh, Gatekeeper, revert
-2. [`SAFETY.md`](./SAFETY.md) — what is never allowed
+2. [`SAFETY.md`](./SAFETY.md) — read before apply or theme pack PRs
 3. [`AGENTS.md`](./AGENTS.md) — agent workflow for theme prompts
 4. [`themes/README.md`](./themes/README.md) — theme pack layout (`make help` guards)
 4b. [`themes/example/`](./themes/example/) — documented example scaffold
