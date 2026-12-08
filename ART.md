@@ -1,5 +1,7 @@
 # Icon art guidelines
 
+Never edit app bundles — see [`SAFETY.md`](./SAFETY.md).
+
 Theme PNGs must be **logo-only** on a **transparent** background.
 
 ## Do
