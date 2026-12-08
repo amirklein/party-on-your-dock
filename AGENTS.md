@@ -8,6 +8,8 @@ When the user says anything like **"change my theme to X"**, **"party theme: X"*
 
 ## Hard rules (never break these)
 
+Read [`SAFETY.md`](./SAFETY.md) and [`themes/README.md`](./themes/README.md) before apply. Pack authors: logo-only art per [`ART.md`](./ART.md).
+
 1. **Never modify app bundles.** Do **not** replace `Contents/Resources/*.icns`, edit `Info.plist`, touch `Assets.car`, ad-hoc resign, or rewrite anything inside `.app`. That breaks code signing / Gatekeeper (“damaged and can’t be opened”).
 2. **Safe apply only:** `fileicon set` / `NSWorkspace.setIcon` on the `.app` wrapper (custom icon). If that fails or Dock won’t show it, **skip** — do not escalate to bundle edits.
 3. **Icon art = logo only.** Restyles must be the **symbol/logo itself** restyled in the theme. **No** full-bleed square backgrounds, no fake macOS squircle chrome, no Smash-Ball poster frames, no explosion backdrops behind a plate. Transparent canvas; just the mark.
