@@ -19,6 +19,8 @@ We want this project to be welcoming and useful.
 
 This applies in issues, pull requests, and project discussions.
 
+Theme packs and safety policy: [`themes/README.md`](./themes/README.md), [`SAFETY.md`](./SAFETY.md).
+
 ## Reporting
 
 If you experience or witness unacceptable behavior, open a private report to the maintainers with relevant links/context.
