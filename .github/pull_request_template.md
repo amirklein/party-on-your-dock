@@ -8,6 +8,7 @@
 - [ ] I did **not** edit anything inside any `.app/Contents/` path
 - [ ] I did **not** replace `.icns`, `Assets.car`, or `Info.plist`
 - [ ] I did **not** use `codesign --sign` / ad-hoc re-signing
+- [ ] I read [`SAFETY.md`](../SAFETY.md) when touching theme/apply flow
 - [ ] I only used safe custom-icon paths (`fileicon` / `NSWorkspace.setIcon`)
 - [ ] I tested `./scripts/poyd help`
 - [ ] I tested `make doctor` (or `./scripts/poyd doctor`)
