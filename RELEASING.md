@@ -39,4 +39,6 @@ party-on-your-dock is currently versioned lightly via `./scripts/poyd version`.
 
 ## Safety reminder
 
+Re-read [`SAFETY.md`](./SAFETY.md) and [`themes/README.md`](./themes/README.md) before shipping theme packs.
+
 Releases must never introduce bundle edits (`.icns` / `Assets.car` / resign). See [`SAFETY.md`](./SAFETY.md).
