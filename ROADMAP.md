@@ -4,9 +4,9 @@ Near-term ideas for party-on-your-dock. None of these require editing app bundle
 
 ## Next
 
-- [ ] CHANGELOG: batch #347-356 follow-up
-- [ ] FAQ: Makefile themes/README in scaffold section
-- [ ] CI: docs-only smoke note in README
+- [ ] CHANGELOG: batch #357-364 follow-up
+- [ ] RELEASING: CI smoke link in checklist
+- [ ] themes/example: Makefile guard hint
 
 ## Shipped
 
@@ -51,6 +51,7 @@ Near-term ideas for party-on-your-dock. None of these require editing app bundle
 - [x] Batch #336-340: RELEASING/SECURITY/themes-example themes/README links
 - [x] Batch #341-346: ART/CoC/FAQ/SECURITY/PR template/README/RELEASING safety cross-links
 - [x] Batch #347-356: AGENTS/Makefile/ARCHITECTURE/CONTRIBUTING/SUPPORT/ART safety follow-ups
+- [x] Batch #357-364: FAQ/README/CONTRIBUTING CI smoke and scaffold docs
 
 ## Non-goals
 
