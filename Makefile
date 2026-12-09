@@ -2,7 +2,7 @@
 
 POYD := ./scripts/poyd
 
-# Require THEME for theme-scoped targets (init-theme uses NAME)
+# Theme packs: themes/README.md | Require THEME for theme-scoped targets (init-theme uses NAME)
 require-theme = $(if $(THEME),,$(error THEME is required, e.g. make apply THEME=n64))
 require-name = $(if $(NAME),,$(error NAME is required, e.g. make init-theme NAME="My Theme"))
 
