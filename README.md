@@ -54,7 +54,7 @@ make revert
 
 Agents: read [`AGENTS.md`](./AGENTS.md) and [`SAFETY.md`](./SAFETY.md) — no bundle surgery, logo-only art, easy revert. See also [`ART.md`](./ART.md) (icon rules) and [`ARCHITECTURE.md`](./ARCHITECTURE.md) (how apply works).
 
-Want to contribute? See [`CONTRIBUTING.md`](./CONTRIBUTING.md). Release checklist: [`RELEASING.md`](./RELEASING.md).
+Want to contribute? See [`CONTRIBUTING.md`](./CONTRIBUTING.md). PRs run macOS **CLI smoke** (`.github/workflows/cli-smoke.yml`). Release checklist: [`RELEASING.md`](./RELEASING.md).
 
 Theme packs: [`themes/README.md`](./themes/README.md). Example scaffold: [`themes/example/`](./themes/example/).
 
