@@ -4,9 +4,9 @@ Near-term ideas for party-on-your-dock. None of these require editing app bundle
 
 ## Next
 
-- [ ] CHANGELOG: batch #341-346 follow-up
-- [ ] AGENTS: SAFETY in hard rules preamble
-- [ ] Makefile: comment link themes/README
+- [ ] CHANGELOG: batch #347-356 follow-up
+- [ ] FAQ: Makefile themes/README in scaffold section
+- [ ] CI: docs-only smoke note in README
 
 ## Shipped
 
@@ -50,6 +50,7 @@ Near-term ideas for party-on-your-dock. None of these require editing app bundle
 - [x] Batch #329-335: ART/PR template/README/SUPPORT/AGENTS themes/README links
 - [x] Batch #336-340: RELEASING/SECURITY/themes-example themes/README links
 - [x] Batch #341-346: ART/CoC/FAQ/SECURITY/PR template/README/RELEASING safety cross-links
+- [x] Batch #347-356: AGENTS/Makefile/ARCHITECTURE/CONTRIBUTING/SUPPORT/ART safety follow-ups
 
 ## Non-goals
 
