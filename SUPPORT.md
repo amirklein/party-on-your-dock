@@ -13,7 +13,7 @@
 7b. `make help` — CLI + Make target list with THEME/NAME guard hints (README quick start)
 8. `make list` / `make dock` — list apps before theming
 8b. `make extract` — backup Dock icon renders to `originals/` (local)
-9. [`RELEASING.md`](./RELEASING.md) — release smoke checklist
+9. [`RELEASING.md`](./RELEASING.md) — release smoke checklist (`cli-smoke.yml` on PRs)
 10. `./scripts/refresh-dock.sh` or `make refresh` — safe Dock refresh (no bundle edits)
 11. `make revert` — clear custom icons (Dock)
 12. `make coverage THEME=<slug>` — Dock coverage before apply
