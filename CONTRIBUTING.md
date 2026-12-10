@@ -23,6 +23,8 @@ Grant **App Management** to your terminal / Cursor in System Settings → Privac
 
 ## Suggested change sizes
 
+CI: macOS CLI smoke runs on every PR (see [`.github/workflows/cli-smoke.yml`](./.github/workflows/cli-smoke.yml)).
+
 Prefer small PRs:
 
 1. CLI command or flag
