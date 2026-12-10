@@ -31,6 +31,7 @@
 - [ ] I tested `make apply THEME=example` (if apply changed) || true
 
 ## Test Plan
+- [ ] CI **CLI smoke** passed (or noted why N/A for docs-only)
 - [ ] 
 
 ## Scope
