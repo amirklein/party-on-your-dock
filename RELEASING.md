@@ -34,7 +34,7 @@ party-on-your-dock is currently versioned lightly via `./scripts/poyd version`.
    make verify || true
    # optional: source ./scripts/poyd.bash (see CONTRIBUTING#shell-completion)
    ```
-4. Open a PR; confirm CI smoke is green
+4. Open a PR; confirm [**CLI smoke**](./.github/workflows/cli-smoke.yml) is green
 5. Merge to `main`
 
 ## Safety reminder
