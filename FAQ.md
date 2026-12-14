@@ -88,4 +88,4 @@ make validate THEME=my-theme
 make help   # THEME/NAME guards; see themes/README.md
 ```
 
-See [`themes/example/`](./themes/example/) and [`themes/README.md`](./themes/README.md) (`make help` for `THEME`/`NAME` guards). For agent-driven prompts (“change my theme to …”), see [`AGENTS.md`](./AGENTS.md).
+See [`themes/example/`](./themes/example/) and [`themes/README.md`](./themes/README.md) (`make help` for `THEME`/`NAME` guards). Contributors: PRs run [`CLI smoke`](./.github/workflows/cli-smoke.yml) on macOS. For agent-driven prompts (“change my theme to …”), see [`AGENTS.md`](./AGENTS.md).
