@@ -141,7 +141,7 @@ This **removes** custom icons (stock icons return). It must not leave substitute
 | `./scripts/theme-coverage.sh <slug>` | Dock coverage report for a theme pack |
 | `./scripts/refresh-dock.sh` | Safe Dock/Finder refresh after apply |
 
-See also [`SAFETY.md`](./SAFETY.md).
+PRs run macOS [**CLI smoke**](./.github/workflows/cli-smoke.yml). See also [`SAFETY.md`](./SAFETY.md).
 
 ## Repo layout
 ```
