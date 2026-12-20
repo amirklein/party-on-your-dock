@@ -38,4 +38,4 @@ make revert
 
 See also [`themes/README.md`](./themes/README.md) (pack layout, `make help` guards) and [`themes/example/`](./themes/example/) for a documented scaffold.
 
-Make targets: `make help`; pack layout: [`themes/README.md`](./themes/README.md).
+Make targets: `make help`; pack layout: [`themes/README.md`](./themes/README.md). Contributors: PRs run [CLI smoke](./.github/workflows/cli-smoke.yml) on macOS.
