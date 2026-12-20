@@ -23,4 +23,4 @@ Theme packs and safety policy: [`themes/README.md`](./themes/README.md), [`SAFET
 
 ## Reporting
 
-If you experience or witness unacceptable behavior, open a private report to the maintainers with relevant links/context.
+If you experience or witness unacceptable behavior, open a private report to the maintainers with relevant links/context. Include whether [CLI smoke](./.github/workflows/cli-smoke.yml) failed on the PR when reporting unsafe theming advice.
