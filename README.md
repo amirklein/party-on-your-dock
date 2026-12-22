@@ -83,9 +83,9 @@ See [`SECURITY.md`](./SECURITY.md) for vulnerability reporting and hard security
 
 ## Community
 
-Theme pack authors: [`themes/README.md`](./themes/README.md).
+Theme pack authors: [`themes/README.md`](./themes/README.md). PRs run macOS [`CLI smoke`](./.github/workflows/cli-smoke.yml).
 
-See [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
+See [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) (include CI failures when reporting unsafe theming).
 
 ## License
 
