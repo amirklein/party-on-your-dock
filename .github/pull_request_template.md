@@ -35,4 +35,5 @@
 - [ ] 
 
 ## Scope
+- [ ] I followed [`CODE_OF_CONDUCT.md`](../CODE_OF_CONDUCT.md) (especially for safety/conduct in review)
 - [ ] This PR is intentionally small and focused
