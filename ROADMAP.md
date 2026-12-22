@@ -4,9 +4,9 @@ Near-term ideas for party-on-your-dock. None of these require editing app bundle
 
 ## Next
 
-- [ ] CHANGELOG: batch #376-381 follow-up
-- [ ] ART: CLI smoke contributor note
-- [ ] CODE_OF_CONDUCT: CLI smoke reporting pointer
+- [ ] CHANGELOG: batch #382-387 follow-up
+- [ ] themes/example: CLI smoke contributor note
+- [ ] README: CODE_OF_CONDUCT + CLI smoke in Community
 
 ## Shipped
 
@@ -55,6 +55,7 @@ Near-term ideas for party-on-your-dock. None of these require editing app bundle
 - [x] Batch #365-369: RELEASING/SUPPORT/PR template/themes-example CI smoke cross-links
 - [x] Batch #370-375: ARCHITECTURE/SAFETY/AGENTS/FAQ CLI smoke cross-links
 - [x] Batch #376-381: SECURITY/themes/README CLI smoke contributor notes
+- [x] Batch #382-387: ART/CODE_OF_CONDUCT CLI smoke notes
 
 ## Non-goals
 
