@@ -20,6 +20,8 @@
 13. [`CONTRIBUTING.md` — shell completion](./CONTRIBUTING.md#shell-completion) (optional bash/zsh/fish)
 14. `make apply THEME=<slug>` — safe custom icons (Dock); preview with `make preview` / `make preview-revert` first
 
+15. [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) — reporting unsafe theming advice (mention CLI smoke failures)
+
 ## Bugs / features
 
 Use the GitHub issue templates:
