@@ -35,7 +35,7 @@ party-on-your-dock is currently versioned lightly via `./scripts/poyd version`.
    # optional: source ./scripts/poyd.bash (see CONTRIBUTING#shell-completion)
    ```
 4. Open a PR; confirm [**CLI smoke**](./.github/workflows/cli-smoke.yml) is green
-5. Merge to `main`
+5. Merge to `main` (community: [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md))
 
 ## Safety reminder
 
