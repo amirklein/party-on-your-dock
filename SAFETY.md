@@ -22,4 +22,4 @@ Incident (Aug 2026): replacing `Contents/Resources/*.icns` and running `codesign
 
 If the Dock still shows stock icons while apps are running, quit the app, then run `./scripts/refresh-dock.sh` or `make refresh` (safe cache clear + Dock/Finder restart) — **do not** escalate to bundle edits.
 
-Theme packs: [`themes/README.md`](./themes/README.md). Logo-only art: [`ART.md`](./ART.md).
+Theme packs: [`themes/README.md`](./themes/README.md). Logo-only art: [`ART.md`](./ART.md). Report unsafe modification suggestions via [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
